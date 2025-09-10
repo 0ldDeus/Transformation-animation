@@ -1,0 +1,80 @@
+.container {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+    margin-left: 50px;
+  }
+
+  .box {
+    width: 100px;
+    height: 100px;
+    background-color: #4caf50;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+  }
+
+  .rotate {
+    transform: rotate(45deg); /* Поворачивает элемент на 45 градусов */
+  }
+
+  .scale {
+    transform: scale(1.5); /* Увеличивает элемент в 1.5 раза */
+  }
+
+  .translate {
+    transform: translate(30px, 20px); /* Смещает элемент на 30px вправо и 20px вниз */
+  }
+
+  .skew {
+    transform: skew(20deg, 10deg); /* Наклоняет элемент по X на 20° и по Y на 10° */
+  }
+
+   .hover-box {
+    width: 120px;
+    height: 120px;
+    background-color: #2196f3;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    transition: transform 0.7s ease, background-color 0.7s ease; /* Плавное изменение transform и цвета */
+  }
+
+  .hover-box:hover {
+    transform: scale(1.2) rotate(10deg); /* Увеличивает и слегка поворачивает при наведении */
+    background-color: #1976d2;
+  }
+
+   @keyframes moveAndResize {
+    0% {
+      transform: translate(0, 0) scale(1);
+      background-color: #ff5722;
+    }
+    50% {
+      transform: translate(100px, 50px) scale(1.3);
+      background-color: #e91e63;
+    }
+    100% {
+      transform: translate(0, 0) scale(1);
+      background-color: #ff5722;
+    }
+  }
+
+  .animated-box {
+    width: 100px;
+    height: 100px;
+    background-color: #ff5722;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-top: 20px;
+    animation: moveAndResize 3s ease-in-out 1s infinite; /* Анимация длится 3 секунды, начинается через 1 секунду, повторяется бесконечно */
+  }
+
